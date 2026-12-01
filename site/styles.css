@@ -107,9 +107,9 @@ h2 { font-size: clamp(37px, 4vw, 53px); line-height: 1.18; letter-spacing: -1.6p
 .connect-section h2 { font-size: clamp(40px, 4.7vw, 63px); margin-bottom: 26px; }
 .connect-section em { color: #d9b698; }
 .connect-section p:not(.eyebrow) { font-size: 14px; color: #d5dccf; }
-.contact-status { display: inline-flex; justify-content: center; align-items: center; gap: 10px; padding: 13px 22px; border: 1px solid #657a68; border-radius: 3px; font-size: 13px; margin-top: 8px; }
-.status-dot { width: 6px; height: 6px; background: #d9b698; border-radius: 50%; flex-shrink: 0; }
-.connect-section .contact-note { margin: 14px 0 0; font-size: 11px; }
+.contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 8px; }
+.contact-status { display: inline-flex; justify-content: center; align-items: center; padding: 13px 22px; border: 1px solid #657a68; border-radius: 3px; font-size: 13px; overflow-wrap: anywhere; transition: background .2s; }
+.contact-status:hover { background: #345747; }
 .site-footer { padding-block: 42px 25px; }
 .footer-main { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-bottom: 32px; }
 .footer-brand { font-family: var(--serif); font-size: 23px; line-height: 1.3; }

@@ -8,7 +8,7 @@ fonts, analytics, or third-party image services.
 ## Website files
 
 - `site/index.html`: biography, qualifications, practice areas, yoga benefits,
-  and contact status.
+  and contact links.
 - `site/styles.css`: responsive layout and visual design.
 - `site/script.js`: accessible mobile navigation and current copyright year.
 - `site/sitemap.xml`: XML sitemap containing the canonical homepage only.
@@ -39,10 +39,9 @@ To add a portrait, put your image in `site/assets/` and update the hero image
 span when using a real portrait. A portrait-oriented image works best; compress
 it for the web and use a descriptive filename.
 
-Contact information is deliberately not invented. Replace the contact status
-and note in the `connect` section with your public contact details when ready.
-Use a real `mailto:` link, WhatsApp link, or booking URL rather than a form that
-cannot submit. If adding third-party embeds or services, review `_headers` for
+Update the WhatsApp, Instagram, and email links in the `connect` section when
+contact details change. WhatsApp links use the full international number without
+the plus sign. If adding third-party embeds or services, review `_headers` for
 the minimum necessary Content Security Policy changes and add privacy disclosures
 as needed.
 
