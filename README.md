@@ -10,7 +10,8 @@ fonts, analytics, or third-party image services.
 - `site/index.html`: biography, qualifications, practice areas, yoga benefits,
   and contact links.
 - `site/styles.css`: responsive layout and visual design.
-- `site/script.js`: accessible mobile navigation and current copyright year.
+- `site/script.js`: accessible mobile navigation, About photo carousel, and
+  current copyright year.
 - `site/sitemap.xml`: XML sitemap containing the canonical homepage only.
 - `site/robots.txt`: crawler access rules and the public sitemap URL.
 - `site/assets/`: local SVG portrait placeholder and favicon.
@@ -39,7 +40,33 @@ To add a portrait, put your image in `site/assets/` and update the hero image
 span when using a real portrait. A portrait-oriented image works best; compress
 it for the web and use a descriptive filename.
 
-Update the WhatsApp, Instagram, and email links in the `connect` section when
+### About me photos
+
+The About me carousel is separate from the hero portrait. Upload JPEG images
+to `site/assets/` using these exact filenames:
+
+1. `shailesh-yoga.jpg` - Shailesh practising yoga (shown first when available).
+2. `yoga-group-1.jpg` - people practising yoga.
+3. `yoga-group-2.jpg` - another group yoga photo.
+
+On GitHub's mobile website, open `site/assets`, choose **Add file > Upload
+files**, select the photos, and commit them to the production branch. Enable
+the browser's desktop-site mode if the upload option is not visible. Images
+must actually be JPEGs, not just renamed files of another format. Compress
+them before upload and update their `alt` text in `site/index.html` to match
+what the photos show.
+
+Missing or invalid images are skipped; with none available the carousel is
+hidden. The available images appear in the order above. Swipe on a touchscreen
+or use the buttons to change photos; the controls appear only when at least
+two images are available. Refreshing or leaving the About me section resets
+the carousel to its first available photo. JavaScript is required for the
+carousel; the rest of the site remains available without it. After uploading,
+wait for the Cloudflare deployment and refresh the site. If replacing a photo
+with the same filename, cached copies may remain visible for up to a day; use
+a new filename and update its `data-src` in `site/index.html` to bypass cache.
+
+Update the WhatsApp, Instagram, YouTube, and email links in the `connect` section when
 contact details change. WhatsApp links use the full international number without
 the plus sign. If adding third-party embeds or services, review `_headers` for
 the minimum necessary Content Security Policy changes and add privacy disclosures
